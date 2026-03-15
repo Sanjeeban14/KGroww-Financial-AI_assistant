@@ -1,0 +1,8 @@
+sentiment_service/venv
+sentiment_service/__pycache__
+prediction_service/venv
+KGroww/__pycache__
+KGroww/venv
+KGroww/__pycache__
+KGroww/uploads
+KGroww/vectorstore

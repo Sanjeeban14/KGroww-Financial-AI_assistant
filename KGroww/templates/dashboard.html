@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>KGroww Dashboard</title>
+
+<link rel="stylesheet" href="/static/css/dashboard.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <div id="loader">
+<h2>Loading Market Data...</h2>
+</div>
+
+<div id="dashboard" style="display:none">
+
+<div class="header">
+
+<h2>📈 KGroww AI Financial Assistant</h2>
+
+<div>
+<span id="user">Welcome</span>
+<a href="/logout">Logout</a>
+</div>
+
+</div>
+
+<div class="grid">
+
+<!-- STOCK PREDICTION -->
+
+<div class="card">
+
+<h3>Stock Prediction</h3>
+
+<input type="text" id="stockInput" placeholder="Enter Stock (AAPL)">
+<button onclick="predictStock()">Predict</button>
+
+<div id="predictionResult"></div>
+
+<canvas id="stockChart"></canvas>
+
+</div>
+
+<!-- NEWS -->
+
+<div class="card">
+
+<h3>Market News</h3>
+
+<div id="news"></div>
+
+</div>
+
+</div>
+
+
+<!-- CHATBOT SECTION -->
+
+<div class="chatbot-section">
+
+<iframe src="/chatbot"></iframe>
+
+</div>
+</div>
+
+
+<script src="/static/js/prediction.js"></script>
+<script src="/static/js/news.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+MYSQL_HOST = "localhost"
+MYSQL_USER = "root"
+MYSQL_PASSWORD = "2005"
+MYSQL_DB = "kgroww"
+
+PREDICTION_API = "http://localhost:5002/predict"
+NEWS_API = "http://localhost:5001/news"
+
+SECRET_KEY = "kgroww_secret"
